@@ -47,6 +47,9 @@ TagManager:
   - name: Things
     uniqueID: 2126518779
     locked: 0
+  - name: NPCs
+    uniqueID: 1502099931
+    locked: 0
   - name: Characters
     uniqueID: 1026594769
     locked: 0
