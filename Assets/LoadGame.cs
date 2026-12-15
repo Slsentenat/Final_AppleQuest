@@ -1,9 +1,9 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class Load_Game : MonoBehaviour
+public class LoadGame : MonoBehaviour
 {
-    public void LoadGame()
+    public void LoadGameScene()
     {
         SceneManager.LoadScene("Game_Scene");
     }
