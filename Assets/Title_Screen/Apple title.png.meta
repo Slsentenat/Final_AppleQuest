@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 1a60c66beb3cc744993637be66b3dab2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7719109176511738103
+    second: Apple title_0
+  - first:
+      213: 5031429502112580686
+    second: Apple title_1
+  - first:
+      213: 775814854353813156
+    second: Apple title_2
+  - first:
+      213: -2563080705084505960
+    second: Apple title_3
+  - first:
+      213: 8863854214642767748
+    second: Apple title_4
+  - first:
+      213: -7063337543179693110
+    second: Apple title_5
+  - first:
+      213: -5487842854383005752
+    second: Apple title_6
+  - first:
+      213: 3855117102232116821
+    second: Apple title_7
+  - first:
+      213: 445235160265194113
+    second: Apple title_8
+  - first:
+      213: -3034282360917083339
+    second: Apple title_9
+  - first:
+      213: -5310215878393090222
+    second: Apple title_10
+  - first:
+      213: -327214250677074483
+    second: Apple title_11
+  - first:
+      213: 6043215481979060991
+    second: Apple title_12
+  - first:
+      213: 2954686528990338730
+    second: Apple title_13
+  - first:
+      213: 8736714966910751960
+    second: Apple title_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Apple title_0
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 387
+        width: 560
+        height: 637
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0b07006e8cf1b60800000000000000
+      internalID: 7719109176511738103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_1
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 607
+        width: 213
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4447d9797a33d540800000000000000
+      internalID: 5031429502112580686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_2
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 625
+        width: 246
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aefa35ef7f34ca00800000000000000
+      internalID: 775814854353813156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_3
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 613
+        width: 244
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890c7c2bdab1e6cd0800000000000000
+      internalID: -2563080705084505960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_4
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 571
+        width: 225
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48791ac027cb20b70800000000000000
+      internalID: 8863854214642767748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_5
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 432
+        width: 149
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3181a7debf9fd90800000000000000
+      internalID: -7063337543179693110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_6
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 451
+        width: 121
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfc551fff347d3b0800000000000000
+      internalID: -5487842854383005752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_7
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 449
+        width: 114
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e14164490208530800000000000000
+      internalID: 3855117102232116821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_8
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 451
+        width: 93
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18afe11f40bcd2600800000000000000
+      internalID: 445235160265194113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_9
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 189
+        width: 453
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bbd41e44014e5d0800000000000000
+      internalID: -3034282360917083339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_10
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 295
+        width: 54
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fadb71bc25e46b0800000000000000
+      internalID: -5310215878393090222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_11
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 220
+        width: 559
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc582f66f50857bf0800000000000000
+      internalID: -327214250677074483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_12
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 238
+        width: 350
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2c0886670ddd350800000000000000
+      internalID: 6043215481979060991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_13
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 245
+        width: 41
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaed9175eb7210920800000000000000
+      internalID: 2954686528990338730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Apple title_14
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 205
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4dd8a29fb0f3970800000000000000
+      internalID: 8736714966910751960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Apple title_0: 7719109176511738103
+      Apple title_1: 5031429502112580686
+      Apple title_10: -5310215878393090222
+      Apple title_11: -327214250677074483
+      Apple title_12: 6043215481979060991
+      Apple title_13: 2954686528990338730
+      Apple title_14: 8736714966910751960
+      Apple title_2: 775814854353813156
+      Apple title_3: -2563080705084505960
+      Apple title_4: 8863854214642767748
+      Apple title_5: -7063337543179693110
+      Apple title_6: -5487842854383005752
+      Apple title_7: 3855117102232116821
+      Apple title_8: 445235160265194113
+      Apple title_9: -3034282360917083339
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
