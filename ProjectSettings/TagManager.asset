@@ -53,5 +53,8 @@ TagManager:
   - name: Characters
     uniqueID: 1026594769
     locked: 0
+  - name: Leaves
+    uniqueID: 1593906301
+    locked: 0
   m_RenderingLayers:
   - Default
